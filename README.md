@@ -13,9 +13,9 @@
 Python 3.11+，无第三方依赖。`python scripts/build.py` 生成 `docs/index.html`，直接双击即可离线阅读、搜索、筛选、复制本站原创示例。也可执行 `python -m http.server 8000 --directory docs`。
 
 ## 发布到 GitHub Pages
-创建公开仓库 `fangfengxiang/prompt-atlas`，初始化 main，上传本项目全部文件。进入 Settings → Pages → Build and deployment，选择 GitHub Actions；在 Actions 页面手动运行 Deploy Prompt Atlas，后续 main 推送自动构建发布。也可改用 Deploy from a branch → main → /docs（此时禁用 Actions 部署工作流，且每次提交前更新生成文件）。
+公开仓库 `fangfengxiang/prompt-atlas` 已初始化。进入 Settings → Pages → Build and deployment，选择 GitHub Actions；在 Actions 页面手动运行 Deploy Prompt Atlas，后续 main 推送自动构建发布。也可改用 Deploy from a branch → main → /docs（此时禁用 Actions 部署工作流，且每次提交前更新生成文件）。
 
-预期地址：https://fangfengxiang.github.io/prompt-atlas/ （尚未发布）。
+站点地址：https://fangfengxiang.github.io/prompt-atlas/ （以 Pages 部署状态为准）。
 
 ## 内容维护
 `content/<栏目>/<id>.md` 是唯一内容源，头部 JSON 元数据（用 `---` 分隔），正文为 Markdown。`site/index.html` 为模板，`docs/index.html` 为生成产物。不要直接编辑 docs。运行构建会检查字段、ID、目录与链接格式。
