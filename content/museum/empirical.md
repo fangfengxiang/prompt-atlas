@@ -14,7 +14,14 @@
   "status": "未实测",
   "source_type": "一手资料",
   "checked": "2026-12-15",
-  "prompt_origin": "本站原创改写，非作者原文"
+  "prompt_origin": "本站双语原创改写 · 非作者原文",
+  "collection": "poteto",
+  "stage": "验证",
+  "hook": "别说它应该可以，拿证据来。",
+  "why": "把模型自信转化为可观察、可复现的证据。",
+  "prompt_en": "Do not infer the conclusion from code alone. Run the smallest reproducible experiment, report the observations, and state what remains unverified.",
+  "prompt_zh": "不要仅凭代码推测结论。运行最小可复现实验，提供观察结果，明确尚未验证的部分。",
+  "bilingual_kind": "adaptation"
 }
 ---
 ## 为什么有趣
@@ -24,7 +31,3 @@
 ## 验证
 测试能否区分实际运行成功和仅阅读代码后的推测。
 
-## 可复制示例（本站原创改写）
-```text
-不要仅凭代码推测结论。运行最小可复现实验，提供观察结果，明确尚未验证的部分。
-```

@@ -8,6 +8,9 @@ for path in sorted((root/'content').glob('*/*.md')):
  assert required<=r.keys(),path
  assert r['id'] not in ids and r['id']==path.stem and r['category']==path.parent.name and r['category'] in cats,path
  assert r['source'].startswith('https://') and r['tags'] and body.strip(),path
+ if 'prompt_en' in r:
+  assert r.get('prompt_zh') and r.get('collection') and r.get('hook') and r.get('why'),path
+  assert r.get('bilingual_kind')=='adaptation' or (r.get('source_blob') and r.get('license')),path
  ids.add(r['id']); m=re.search(r'\n## 可复制示例（本站原创改写）\n```text\n(.*?)\n```\s*$',body,re.S)
  r['prompt']=m.group(1) if m else '';r['body']=(body[:m.start()] if m else body).strip();items.append(r)
 assert set(cats)=={x['category'] for x in items}
