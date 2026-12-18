@@ -31,7 +31,7 @@ Python 3.11+，无第三方依赖。`python scripts/build.py` 生成 `docs/index
 首版使用 Python 标准库静态生成代替 Astro，便于零依赖构建和离线验证；未来可在内容契约保持不变的情况下迁移 Astro。生成站支持单页检索及可分享条目 hash。
 
 ## 展览与许可
-- [武夷梅占 · 做事之道](https://fangfengxiang.github.io/prompt-atlas/#wuyi-meizhan)：作者主动提供原作并要求本站收录；未声明开放许可，英文为本站译文。
+- [武夷梅占的系统提示词](https://fangfengxiang.github.io/prompt-atlas/#wuyi-meizhan)：作者主动提供原作并要求本站收录；未声明开放许可，英文为本站译文。
 - [Poteto](https://fangfengxiang.github.io/prompt-atlas/#poteto)：pstack MIT。
 - [Fabric](https://fangfengxiang.github.io/prompt-atlas/#fabric)：MIT。
 - [李继刚](https://fangfengxiang.github.io/prompt-atlas/#lijigang)：write-prompt Apache-2.0；英文为本站译文。
