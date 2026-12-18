@@ -15,3 +15,6 @@
 ## 多展览策展
 - 以 collection 标记展览，original_lang 表示原文语言，author/ license_path 记录作者及适用许可。译文注明非官方；中文原作优先展示中文。只收录许可明确、可核验的原文，保留原始作者与文件 blob SHA。对源码元指令注明摘录范围；对研究性实验注明原创与未运行。
 - 展览至少提供策展导读、代表性卡片、独特思想、具体应用及失效边界；不得以数量替代质量。
+
+## 作者主动投稿
+- 原作按作者提供的文字及标点归档，`bilingual_kind: author_submission` 标记，保存 author、original_lang、checked、rights_note 和 source_label；站内存档链接不得伪装成外部发表来源。作者明确要求本站收录不等于授予开放许可；翻译、解读与原作分开，未实测明示。

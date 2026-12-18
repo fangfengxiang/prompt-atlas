@@ -7,7 +7,7 @@
 
 ## 栏目
 工程指南 / 提示词博物馆 / 系统提示词库 / 设计模式 / 专题研究 / 实验室。
-策展专题：Poteto / Fabric / 李继刚 / Mollick / DSPy。系统提示词、用户指令、Skill 分别标记，原文只链接经许可或可公开查阅的源头，原创示例明确注明。
+策展专题：武夷梅占 / Poteto / Fabric / 李继刚 / Mollick / DSPy。系统提示词、用户指令、Skill 分别标记，原文只链接经许可或可公开查阅的源头，原创示例明确注明。
 
 ## 本地使用
 Python 3.11+，无第三方依赖。`python scripts/build.py` 生成 `docs/index.html`，直接双击即可离线阅读、搜索、筛选、复制本站原创示例。也可执行 `python -m http.server 8000 --directory docs`。
@@ -31,6 +31,7 @@ Python 3.11+，无第三方依赖。`python scripts/build.py` 生成 `docs/index
 首版使用 Python 标准库静态生成代替 Astro，便于零依赖构建和离线验证；未来可在内容契约保持不变的情况下迁移 Astro。生成站支持单页检索及可分享条目 hash。
 
 ## 展览与许可
+- [武夷梅占 · 做事之道](https://fangfengxiang.github.io/prompt-atlas/#wuyi-meizhan)：作者主动提供原作并要求本站收录；未声明开放许可，英文为本站译文。
 - [Poteto](https://fangfengxiang.github.io/prompt-atlas/#poteto)：pstack MIT。
 - [Fabric](https://fangfengxiang.github.io/prompt-atlas/#fabric)：MIT。
 - [李继刚](https://fangfengxiang.github.io/prompt-atlas/#lijigang)：write-prompt Apache-2.0；英文为本站译文。
